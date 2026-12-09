@@ -14,7 +14,7 @@ Para reduzir a complexidade computacional do problema, foi empregada uma estrat�
 
 ## Modelos desenvolvidos
 
-Ao longo do projeto, foram desenvolvidas três versões da modelagem matemática:
+Ao longo do projeto, foram desenvolvidas três versões da modelagem matemática, de forma incremental e complementar. Cada novo modelo incorpora as funcionalidades do modelo anterior e acrescenta novos mecanismos de otimização, ampliando progressivamente a abrangência da modelagem e sua capacidade de representar o problema logístico.
 
 - **Modelo 1 — Maximização do lucro:** formulação base com seleção heurística de rotas marítimas e otimização integrada das operações logísticas.
 
